@@ -1,0 +1,6 @@
+{
+  "name": "BraveBridge",
+  "description": "Lets deal with this together! An empathetic, highly interactive platform mapping cancer patients’ journeys into actionable analytics for BCF Singapore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
